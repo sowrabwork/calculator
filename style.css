@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+}
+.calbody{
+    background-color: rgb(2, 4, 58);
+    margin-top: 50px;
+    
+}
+
+.button{
+    background-image: linear-gradient(270deg,rgb(5, 5, 96),rgb(110, 110, 255));
+    margin: 10px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 2em;
+
+}
+.display{
+    background-image: linear-gradient(270deg,rgb(5, 5, 96),rgb(110, 110, 255));
+    padding: 30px;
+    text-align: end;
+    font-size: 2em;
+    border-radius: 10px;
+    border: solid blue;
+}
+#displayText{
+    font-size: 1.7em;
+}
+.calbody{
+    max-width: 650px;
+}
